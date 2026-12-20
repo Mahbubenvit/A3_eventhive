@@ -5,7 +5,9 @@ events, and users book one or more tickets for them. The queries show booking
 history, events never booked, available tech events, and ticket revenue.
 
 GitHub repository: https://github.com/Mahbubenvit/A3_eventhive
+
 ERD: https://drive.google.com/file/d/181VZEJGMz-Pi53ZIDS7mzyckdZ0jkekQ/view?usp=sharing
+
 Viva video: https://drive.google.com/file/d/1aeZ9skrRegXfyooi1wbXufUiOU76lN2z/view?usp=sharing
 
 ## Table relationships
